@@ -1,0 +1,21 @@
+# Credenciales — NUNCA subir
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+package-lock.json
+
+# Datos de sesión local (personales)
+data/session/perfil.json
+data/watchlist/watchlist.json
+
+# Claude Code
+.claude/
+
+# Generador del doc (solo para desarrollo)
+generar_doc.js
